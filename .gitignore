@@ -1,0 +1,5 @@
+# Python bytecode
+*.pyc
+
+# Everything inside cache directories
+cache/
